@@ -1,31 +1,30 @@
-# Trajektorien-Toolbox
+# Trajectory toolbox
 
-Dieses Repo enthält eine Sammlung von Matlab-Funktionen zum Thema Trajektorien.
+This repository contains a collection of Matlab functions on trajectories.
 
 Moritz Schappler, schappler@imes.uni-hannover.de, 2018-03  
-(C) Institut für mechatronische Systeme, Universität Hannover
+(C) Institute of Mechatronic Systems, University of Hannover
 
-## Benutzung
+## Usage
 
-Für die Benutzung des Repos muss die Pfadinitialisierung durchgeführt werden mit dem Skript `trajectory_toolbox_path_init.m` aus dem Hauptordner.
+To use this repository, the path has to be initialized with the script `trajectory_toolbox_path_init.m` from the root folder.
 
-### Abhängigkeiten
+### Dependencies
 
-Einige Funktionen benötigen das Repo `matlab-ext` mit externen Funktionen und Toolboxen.
+Some functions need the repository robotics-dep-ext ([GitHub](https://github.com/SchapplM/robotics-dep-ext), [LUH internal](https://gitlab.projekt.uni-hannover.de/imes-material/matlab-ext)) with external functions and toolboxes.
 
-### Modultests
+### Unit tests
 
-Die einzelnen Funktionen des Repos können über die Modultests aus dem Ordner `examples_tests` gestartet werden. Die Funktionsfähigkeit des Gesamt-Repos kann mit dem Gesamt-Testskript `trajectory_toolbox_test_repo.m` aus dem Hauptordner geprüft werden.
+The individual functions of the repository can be run through the unit tests in the folder `examples_tests`. The correct functioning of the whole repository can be checked with the overall test script `trajectory_toolbox_test_repo.m` from the root folder.
 
-## Inhalt
+## Contents
 
-Hier erfolgt eine kurze Übersicht der im Repo enthaltenen Funktionen. Die Funktionsweise ist in den jeweiligen Funktionsdateien und Modultests erklärt.
+This section gives a short overview of the functions in this repository. How they work is explained in the respective function files and unit tests.
 
-* Trapez-Profile beliebiger stetiger Differenzierbarkeit: `traj_trapezN.m`, `traj_trapezN_single.m`
-* Polynom-Profile beliebiger stetiger Differenzierbarkeit basierend auf Bernstein-Polynomen: `traj_polynomN_single.m`
-* Kegel-Trajektorie im Arbeitsraum: `traj_rot_cone_angaxis.m`
+* Trapezoidal profiles of arbitrary continuous differentiability: `traj_trapezN.m`, `traj_trapezN_single.m`
+* Polynomial profiles of arbitrary continuous differentiability based on Bernstein polynomials: `traj_polynomN_single.m`
+* Cone trajectory in the workspace: `traj_rot_cone_angaxis.m`
 
-## Erweiterung
+## Extension
 
-Weitere allgemeine Funktionen sollen unter Verwendung des Benennungsschemas und grundsätzlicher Programmierkonventionen ergänzt werden und damit allen Institutsangehörigen zur Verfügung gestellt werden.
-
+Further general functions should be added following the naming scheme and basic programming conventions, and thereby be made available to all members of the institute.
