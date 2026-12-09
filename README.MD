@@ -24,7 +24,14 @@ This section gives a short overview of the functions in this repository. How the
 * Trapezoidal profiles of arbitrary continuous differentiability: `traj_trapezN.m`, `traj_trapezN_single.m`
 * Polynomial profiles of arbitrary continuous differentiability based on Bernstein polynomials: `traj_polynomN_single.m`
 * Cone trajectory in the workspace: `traj_rot_cone_angaxis.m`
+* Trajectory of several axes through given points with trapezoidal acceleration profiles: `traj_trapez2_multipoint.m`, used in most examples of the robotics toolbox
+* Velocity profile for decelerating a nullspace motion in rest-to-rest motions: `nullspace_maxvel_from_tasktraj.m`
 
 ## Extension
 
 Further general functions should be added following the naming scheme and basic programming conventions, and thereby be made available to all members of the institute.
+
+## References
+
+* [LambrechtsBoeSte2005] Lambrechts, P., Boerlage, M., Steinbuch, M.: Trajectory planning and feedforward design for electromechanical motion systems, Control Engineering Practice 13(2) (2005), [doi:10.1016/j.conengprac.2004.02.010](https://doi.org/10.1016/j.conengprac.2004.02.010)
+  * Trapezoidal profiles
